@@ -1,0 +1,258 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-19T02:58:00.000Z",
+  "title": "Design System: Âm Lịch Hôm Nay",
+  "extensions": {
+    "colorMeta": {
+      "do-son": {
+        "role": "primary",
+        "displayName": "Đỏ Son",
+        "canonical": "#B83B2A",
+        "tonalRamp": ["#3D110C", "#5B1A12", "#7A2419", "#9F3122", "#B83B2A", "#D46555", "#F2C9C3", "#FDF1EF"]
+      },
+      "do-son-deep": {
+        "role": "primary",
+        "displayName": "Đỏ Son Đậm",
+        "canonical": "#9F3122",
+        "tonalRamp": ["#330E09", "#4F160E", "#6B1F15", "#86281B", "#9F3122", "#C45445", "#EBB8B1", "#FCEBE9"]
+      },
+      "do-son-soft": {
+        "role": "primary",
+        "displayName": "Đỏ Son Dịu",
+        "canonical": "#FDF1EF",
+        "tonalRamp": ["#451510", "#682119", "#8E3127", "#B34B3F", "#D5786E", "#EEB3AC", "#F8D8D4", "#FDF1EF"]
+      },
+      "do-son-border": {
+        "role": "primary",
+        "displayName": "Viền Đỏ Son",
+        "canonical": "#F2C9C3",
+        "tonalRamp": ["#421611", "#63221B", "#873228", "#AC4A3F", "#CC7268", "#E3A39B", "#F2C9C3", "#FBF0EE"]
+      },
+      "vang-nen": {
+        "role": "secondary",
+        "displayName": "Vàng Nến",
+        "canonical": "#B87314",
+        "tonalRamp": ["#3A2304", "#573607", "#76490B", "#975E0F", "#B87314", "#D4963D", "#F4D8A8", "#FEF6E7"]
+      },
+      "vang-nen-soft": {
+        "role": "secondary",
+        "displayName": "Vàng Nến Dịu",
+        "canonical": "#FEF6E7",
+        "tonalRamp": ["#402A08", "#61400E", "#845815", "#A87424", "#C99848", "#E6C282", "#F7E4BE", "#FEF6E7"]
+      },
+      "vang-nen-border": {
+        "role": "secondary",
+        "displayName": "Viền Vàng Nến",
+        "canonical": "#F4D8A8",
+        "tonalRamp": ["#3E2907", "#5E3E0C", "#805613", "#A47221", "#C49343", "#DFB874", "#F4D8A8", "#FCF4E3"]
+      },
+      "xanh-ngoc": {
+        "role": "tertiary",
+        "displayName": "Xanh Ngọc",
+        "canonical": "#227A4B",
+        "tonalRamp": ["#0A2617", "#103B24", "#165031", "#1C653E", "#227A4B", "#469E6E", "#9ED6B7", "#EEF8F2"]
+      },
+      "xanh-ngoc-soft": {
+        "role": "tertiary",
+        "displayName": "Xanh Ngọc Dịu",
+        "canonical": "#EEF8F2",
+        "tonalRamp": ["#0E291A", "#163F28", "#1F5638", "#2B704B", "#478F68", "#7CB897", "#BBE0CB", "#EEF8F2"]
+      },
+      "giay-do": {
+        "role": "neutral",
+        "displayName": "Giấy Dó",
+        "canonical": "#FAF8F5",
+        "tonalRamp": ["#2A2723", "#423D37", "#5C564E", "#797268", "#999186", "#BBB4A9", "#DED9D0", "#FAF8F5"]
+      },
+      "giay-trang": {
+        "role": "neutral",
+        "displayName": "Giấy Trắng",
+        "canonical": "#FFFFFF",
+        "tonalRamp": ["#262626", "#404040", "#595959", "#737373", "#949494", "#B8B8B8", "#DEDEDE", "#FFFFFF"]
+      },
+      "giay-tram": {
+        "role": "neutral",
+        "displayName": "Giấy Trầm",
+        "canonical": "#F4F0EA",
+        "tonalRamp": ["#2B2721", "#443E35", "#5F574C", "#7C7366", "#9C9284", "#BEB5A8", "#E0D9CE", "#F4F0EA"]
+      },
+      "vien-giay": {
+        "role": "neutral",
+        "displayName": "Viền Giấy",
+        "canonical": "#E8E2D9",
+        "tonalRamp": ["#2A2621", "#423C34", "#5C5449", "#796F62", "#998F81", "#BCB3A5", "#DDD6CB", "#E8E2D9"]
+      },
+      "vien-dam": {
+        "role": "neutral",
+        "displayName": "Viền Đậm",
+        "canonical": "#D6CEC2",
+        "tonalRamp": ["#28241F", "#403A32", "#595146", "#756B5E", "#958A7B", "#B8AE9F", "#D6CEC2", "#EFECE7"]
+      },
+      "muc-than": {
+        "role": "neutral",
+        "displayName": "Mực Than",
+        "canonical": "#1E242B",
+        "tonalRamp": ["#111519", "#1E242B", "#313A44", "#475361", "#637182", "#8896A6", "#BCC5D0", "#EAEEF2"]
+      },
+      "muc-mo": {
+        "role": "neutral",
+        "displayName": "Mực Mờ",
+        "canonical": "#66707A",
+        "tonalRamp": ["#1B1E22", "#2C3137", "#3F464E", "#525B65", "#66707A", "#89939D", "#B7BFC7", "#E9ECEF"]
+      }
+    },
+    "typographyMeta": {
+      "brand": { "displayName": "Brand", "purpose": "Tiêu đề ứng dụng ở thanh trên cùng." },
+      "month-title": { "displayName": "Month Title", "purpose": "Tiêu đề tháng dương lịch trên đầu lưới lịch." },
+      "card-title": { "displayName": "Card Title", "purpose": "Tiêu đề các thẻ chức năng và hộp thoại." },
+      "body": { "displayName": "Body", "purpose": "Nội dung danh sách ngày giỗ, bảng xem trước và văn bản hướng dẫn." },
+      "label": { "displayName": "Label", "purpose": "Nhãn nút bấm, trường nhập liệu và trạng thái đồng bộ." },
+      "caption": { "displayName": "Caption", "purpose": "Chữ in hoa đầu cột thứ, nhãn ngày âm và badge phụ." },
+      "mono": { "displayName": "Mono", "purpose": "Hiển thị appsscript.json, Code.gs và ô nhập/xuất Base64." }
+    },
+    "shadows": [
+      {
+        "name": "ambient-card",
+        "value": "0 1px 2px rgba(30, 36, 43, 0.04), 0 4px 12px rgba(30, 36, 43, 0.03)",
+        "purpose": "Đổ bóng rất dịu cho thẻ nội dung (.card) và thanh đồng bộ (.sync-bar)."
+      },
+      {
+        "name": "toast-float",
+        "value": "0 8px 24px rgba(0, 0, 0, 0.16)",
+        "purpose": "Nâng nhẹ thông báo nhanh (.toast) trên góc dưới phải."
+      },
+      {
+        "name": "dialog-modal",
+        "value": "0 20px 50px rgba(30, 36, 43, 0.25)",
+        "purpose": "Tách hộp thoại Đồng bộ & Cài đặt (.drive-dialog) khỏi lớp nền mờ."
+      },
+      {
+        "name": "focus-ring",
+        "value": "0 0 0 2px rgba(184, 59, 42, 0.14)",
+        "purpose": "Vòng sáng khi focus vào ô nhập liệu hoặc chọn ngày trên lịch."
+      }
+    ],
+    "motion": [
+      {
+        "name": "control-transition",
+        "value": "0.15s ease",
+        "purpose": "Chuyển màu nền và viền mượt cho nút bấm (.btn)."
+      },
+      {
+        "name": "cell-transition",
+        "value": "0.14s ease",
+        "purpose": "Phản hồi hover và trạng thái chọn trên ô lịch (.cal-cell)."
+      },
+      {
+        "name": "toast-transition",
+        "value": "0.2s ease",
+        "purpose": "Hiện/ẩn thông báo nhanh (.toast)."
+      },
+      {
+        "name": "press-nudge",
+        "value": "translateY(1px)",
+        "purpose": "Độ lún nhẹ khi nhấn nút (:active)."
+      }
+    ],
+    "breakpoints": [
+      { "name": "tablet", "value": "960px" },
+      { "name": "mobile", "value": "768px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Nút hành động chính như thêm ngày giỗ, lưu cấu hình hoặc xuất file .ics.",
+      "html": "<button type=\"button\" class=\"ds-btn-primary\">+ Thêm ngày giỗ</button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 1px solid #B83B2A; background: #B83B2A; color: #FFFFFF; font-family: \"Be Vietnam Pro\", sans-serif; font-size: 0.84rem; font-weight: 600; padding: 7px 12px; border-radius: 9px; cursor: pointer; transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.05s ease; } .ds-btn-primary:hover { background: #9F3122; border-color: #9F3122; } .ds-btn-primary:focus-visible { outline: none; box-shadow: 0 0 0 2px rgba(184, 59, 42, 0.25); } .ds-btn-primary:active { transform: translateY(1px); }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Nút thao tác phụ như Mở file, Lưu file, Đồng bộ hoặc điều hướng tháng.",
+      "html": "<button type=\"button\" class=\"ds-btn-secondary\">☁️ Đồng bộ</button>",
+      "css": ".ds-btn-secondary { display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 1px solid #D6CEC2; background: #FFFFFF; color: #1E242B; font-family: \"Be Vietnam Pro\", sans-serif; font-size: 0.84rem; font-weight: 600; padding: 7px 12px; border-radius: 9px; cursor: pointer; transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.05s ease; } .ds-btn-secondary:hover { background: #F4F0EA; border-color: #C4BAAF; } .ds-btn-secondary:focus-visible { outline: none; box-shadow: 0 0 0 2px rgba(184, 59, 42, 0.18); } .ds-btn-secondary:active { transform: translateY(1px); }"
+    },
+    {
+      "name": "Surface Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "Khối chứa chính trên nền Giấy Dó với viền mảnh 1px và bóng đổ dịu.",
+      "html": "<div class=\"ds-card\"><div class=\"ds-card-head\">Danh sách Ngày Giỗ (Âm lịch)</div><div class=\"ds-card-body\">Nội dung thẻ nằm trên nền Giấy Trắng sạch sẽ.</div></div>",
+      "css": ".ds-card { background: #FFFFFF; border: 1px solid #E8E2D9; border-radius: 14px; box-shadow: 0 1px 2px rgba(30, 36, 43, 0.04), 0 4px 12px rgba(30, 36, 43, 0.03); overflow: hidden; font-family: \"Be Vietnam Pro\", sans-serif; color: #1E242B; } .ds-card-head { padding: 14px 18px 12px; border-bottom: 1px solid #E8E2D9; font-size: 1.05rem; font-weight: 700; } .ds-card-body { padding: 16px 18px; font-size: 0.9rem; color: #66707A; }"
+    },
+    {
+      "name": "Calendar Day Cell",
+      "kind": "custom",
+      "refersTo": "calendar-cell",
+      "description": "Ô ngày âm dương đặc trưng hiển thị ngày dương, ngày âm và nhãn ngày giỗ.",
+      "html": "<div class=\"ds-cal-row\"><button type=\"button\" class=\"ds-cal-cell ds-is-today\"><div class=\"ds-cal-top\"><span class=\"ds-solar\">19</span><span class=\"ds-today-tag\">Hôm nay</span></div><div class=\"ds-cal-bot\"><span class=\"ds-lunar ds-special\">15/11</span><span class=\"ds-gio-pill\">Giỗ Ông Nội</span></div></button><button type=\"button\" class=\"ds-cal-cell\"><div class=\"ds-cal-top\"><span class=\"ds-solar\">20</span></div><div class=\"ds-cal-bot\"><span class=\"ds-lunar\">16</span></div></button></div>",
+      "css": ".ds-cal-row { display: grid; grid-template-columns: repeat(2, 120px); gap: 8px; font-family: \"Be Vietnam Pro\", sans-serif; font-variant-numeric: tabular-nums; } .ds-cal-cell { min-height: 76px; padding: 7px 8px; border-radius: 10px; border: 1px solid #E8E2D9; background: #FFFFFF; display: flex; flex-direction: column; justify-content: space-between; cursor: pointer; text-align: left; transition: border-color 0.14s ease, background-color 0.14s ease; } .ds-cal-cell:hover { border-color: #D6CEC2; background: #FCFBF9; } .ds-cal-cell:focus-visible { outline: none; border-color: #B83B2A; box-shadow: 0 0 0 2px rgba(184, 59, 42, 0.18); } .ds-cal-cell.ds-is-today { background: #FEF6E7; border-color: #B87314; box-shadow: inset 0 0 0 1px #B87314; } .ds-cal-top { display: flex; justify-content: space-between; align-items: baseline; } .ds-solar { font-size: 1.05rem; font-weight: 700; color: #1E242B; } .ds-today-tag { font-size: 0.65rem; font-weight: 700; text-transform: uppercase; color: #B87314; } .ds-cal-bot { display: flex; flex-direction: column; align-items: flex-end; gap: 3px; } .ds-lunar { font-size: 0.76rem; color: #66707A; font-weight: 500; } .ds-lunar.ds-special { color: #B83B2A; font-weight: 700; } .ds-gio-pill { padding: 1px 6px; border-radius: 999px; background: #FDF1EF; border: 1px solid #F2C9C3; color: #B83B2A; font-size: 0.68rem; font-weight: 600; }"
+    },
+    {
+      "name": "Lunar Badge & Edge Badge",
+      "kind": "chip",
+      "refersTo": "lunar-badge",
+      "description": "Nhãn ngày âm lịch trong danh sách giỗ và nhãn lưu ý tháng thiếu khi xuất lịch.",
+      "html": "<div class=\"ds-badges\"><span class=\"ds-lunar-badge\">15/11 ÂL</span><span class=\"ds-edge-badge\">Tháng thiếu → 29/02 ÂL</span></div>",
+      "css": ".ds-badges { display: inline-flex; flex-wrap: wrap; gap: 8px; align-items: center; font-family: \"Be Vietnam Pro\", sans-serif; font-variant-numeric: tabular-nums; } .ds-lunar-badge { padding: 4px 8px; border-radius: 7px; background: #FDF1EF; border: 1px solid #F2C9C3; color: #B83B2A; font-size: 0.78rem; font-weight: 700; } .ds-edge-badge { padding: 2px 7px; border-radius: 6px; background: #FEF6E7; border: 1px solid #F4D8A8; color: #B87314; font-size: 0.72rem; font-weight: 600; }"
+    },
+    {
+      "name": "Text Input",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Ô nhập tên ngày giỗ, URL Web App hoặc mã bí mật.",
+      "html": "<input type=\"text\" class=\"ds-input\" placeholder=\"Tên ngày giỗ (vd: Giỗ Ông Ngoại)\" />",
+      "css": ".ds-input { width: 280px; padding: 8px 10px; border-radius: 9px; border: 1px solid #D6CEC2; background: #FFFFFF; color: #1E242B; font-family: \"Be Vietnam Pro\", sans-serif; font-size: 0.86rem; } .ds-input:focus { outline: none; border-color: #B83B2A; box-shadow: 0 0 0 2px rgba(184, 59, 42, 0.14); }"
+    },
+    {
+      "name": "Dialog Alert",
+      "kind": "custom",
+      "refersTo": "edge-badge",
+      "description": "Khung thông báo lỗi xác thực hoặc hướng dẫn điền mã bí mật trong hộp thoại đồng bộ.",
+      "html": "<div class=\"ds-alerts\"><p class=\"ds-alert ds-info\">Đã nhận URL Web App từ dữ liệu nhập. Hãy nhập Mã bí mật để kích hoạt.</p><p class=\"ds-alert ds-err\">Sai mã bí mật.</p></div>",
+      "css": ".ds-alerts { display: flex; flex-direction: column; gap: 8px; max-width: 420px; font-family: \"Be Vietnam Pro\", sans-serif; } .ds-alert { margin: 0; padding: 8px 10px; border-radius: 9px; font-size: 0.82rem; line-height: 1.4; } .ds-alert.ds-info { background: #FFFBEB; border: 1px solid #FDE68A; color: #92400E; } .ds-alert.ds-err { background: #FEF2F2; border: 1px solid #FECACA; color: #B83B2A; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Tờ Lịch Giấy Hiện Đại",
+    "overview": "Hệ thống giao diện của Âm Lịch Hôm Nay kết hợp cảm giác ấm áp, trang nhã của tờ lịch giấy Việt Nam với sự gọn sạch, chính xác của một công cụ tra cứu hằng ngày. Thay vì sao chép nguyên xi hình thức lịch bloc truyền thống, mọi bề mặt được giản lược thành các lớp giấy sáng nhẹ trên nền ấm, giúp người dùng ở nhiều độ tuổi đọc ngày dương, ngày âm và ngày giỗ chỉ trong một cái nhìn.\n\nMỗi quyết định thị giác đều ưu tiên tính dễ đọc và sự điềm tĩnh: bảng chữ số thẳng hàng (`tabular-nums`), phân cấp tương phản rõ ràng giữa ngày thường với ngày mùng 1, ngày rằm, Chủ nhật hay ngày giỗ. Hệ thống chủ động tránh xa màu neon chói gắt, dải màu gradient lòe loẹt, hoa văn rồng phượng rườm rà và bố cục dày đặc kiểu cổng thông tin quảng cáo.",
+    "keyCharacteristics": [
+      "Bề mặt giấy ấm (`#FAF8F5`) kết hợp thẻ trắng tinh (`#FFFFFF`) và giấy trầm (`#F4F0EA`) tạo phân tầng dịu mắt.",
+      "Điểm nhấn tiết chế với Đỏ Son (`#B83B2A`) cho hành động chính, Chủ nhật, Mùng 1 / Rằm và ngày giỗ.",
+      "Vàng Nến (`#B87314`) đánh dấu ngày hôm nay và các cảnh báo tháng thiếu / năm âm lệch.",
+      "Đường viền mảnh (`1px solid`) đi trước bóng đổ, giữ bố cục sắc nét trên cả desktop lẫn điện thoại."
+    ],
+    "rules": [
+      {
+        "name": "The Đỏ Son Discipline Rule",
+        "body": "Đỏ Son (`#B83B2A`) chỉ dành cho hành động chính, dấu mốc âm lịch đặc biệt (Mùng 1, Rằm), Chủ nhật và ngày giỗ; không dùng làm màu nền mảng lớn để giữ sự trang nhã của tờ lịch.",
+        "section": "colors"
+      },
+      {
+        "name": "The Warm Paper Ground Rule",
+        "body": "Nền ứng dụng luôn giữ tông Giấy Dó (`#FAF8F5`) và bề mặt phụ dùng Giấy Trầm (`#F4F0EA`) thay vì xám lạnh, bảo đảm cảm giác ấm áp như giấy thật mà vẫn sạch sẽ.",
+        "section": "colors"
+      },
+      {
+        "name": "The Hairline Before Shadow Rule",
+        "body": "Mọi khối thẻ, ô lịch và thanh công cụ đều phải phân tách bằng viền `1px` trước khi dùng bóng đổ; tuyệt đối không dùng bóng đổ dày hoặc phát sáng neon.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do giữ nền tổng thể Giấy Dó (`#FAF8F5`), thẻ Giấy Trắng (`#FFFFFF`) và bề mặt phụ Giấy Trầm (`#F4F0EA`) để duy trì cảm giác tờ lịch giấy ấm áp.",
+      "Do bật `font-variant-numeric: tabular-nums` cho mọi vùng hiển thị ngày tháng và bảng xem trước.",
+      "Do dùng Đỏ Son (`#B83B2A`) cho hành động chính, Chủ nhật, Mùng 1 / Rằm và ngày giỗ; dùng Vàng Nến (`#B87314`) cho hôm nay và cảnh báo tháng thiếu.",
+      "Do bảo đảm vùng chạm tối thiểu `44px` cho nút, ô nhập và điều khiển lịch trên màn hình `<= 768px`."
+    ],
+    "donts": [
+      "Don't dùng màu neon chói, dải màu gradient lòe loẹt hoặc bóng đổ dày nặng trái với `--shadow-sm`.",
+      "Don't thêm hoa văn rồng phượng, khung viền cổ truyền rườm rà hay nhồi nhét quảng cáo làm mất sự gọn sạch của công cụ tra cứu.",
+      "Don't thêm màu nhấn mới ngoài Đỏ Son (`#B83B2A`), Vàng Nến (`#B87314`) và Xanh Ngọc (`#227A4B`) nếu không có nhu cầu trạng thái rõ ràng."
+    ]
+  }
+}

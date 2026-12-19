@@ -1,0 +1,7 @@
+.tmp/
+node_modules/
+dist/
+.agent/
+.agents/
+.impeccable/config.local.json
+.impeccable/hook.cache.json
