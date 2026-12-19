@@ -744,6 +744,13 @@ body {
   outline-offset: 2px;
 }
 
+.pwa-ios-guide {
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  background: var(--surface-muted);
+  border: 1px solid var(--border);
+}
+
 @media (min-width: 769px) {
   .memorial-list,
   .preview-table-wrap {

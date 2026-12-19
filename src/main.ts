@@ -37,6 +37,7 @@ import {
   type DriveSyncConfig
 } from './driveSync';
 import type { CalendarCell, MemorialEvent, ResolvedMemorial, SolarDate } from './types';
+import { createPwaController, type InstallMode } from './pwa';
 
 type TabName = 'calendar' | 'memorials' | 'export';
 type ModalTabName = 'file-transfer' | 'drive';
@@ -211,6 +212,7 @@ appRoot.innerHTML = `
           <span class="status-dot" id="mobileTopSyncDot"></span>
           <span id="mobileTopSyncText">Đồng bộ</span>
         </button>
+        <button type="button" class="btn btn-sm" id="btnInstallApp" hidden>${ICONS.download}<span>Cài app</span></button>
       </div>
     </header>
 
@@ -452,6 +454,21 @@ appRoot.innerHTML = `
           </div>
         </details>
       </div>
+
+      <div class="dialog-section" id="pwaInstallSection" hidden>
+        <h3 class="dialog-section-title">Cài ứng dụng lên màn hình chính</h3>
+        <div id="pwaInstallPromptRow" hidden>
+          <p class="field-hint" style="margin: 0 0 8px;">Cài <strong>Âm Lịch Hôm Nay</strong> để mở trực tiếp như ứng dụng độc lập và xem lịch ngoại tuyến không cần mạng.</p>
+          <button type="button" class="btn btn-primary btn-sm" id="btnModalInstallApp">${ICONS.download}<span>Cài ứng dụng</span></button>
+        </div>
+        <div id="pwaIosGuide" class="pwa-ios-guide" hidden>
+          <p class="field-hint" style="margin: 0;">Để cài trên iPhone / iPad (Safari):</p>
+          <ol class="guide-steps" style="margin: 6px 0 0;">
+            <li>Bấm nút <strong>Chia sẻ</strong> (biểu tượng ô vuông có mũi tên lên) ở thanh dưới Safari.</li>
+            <li>Cuộn xuống và chọn <strong>Thêm vào Màn hình chính</strong> (<em>Add to Home Screen</em>).</li>
+          </ol>
+        </div>
+      </div>
     </div>
   </dialog>
 `;
@@ -502,7 +519,12 @@ const el = {
   btnCopyBase64: document.getElementById('btnCopyBase64') as HTMLButtonElement,
   btnImportBase64: document.getElementById('btnImportBase64') as HTMLButtonElement,
   appsScriptManifest: document.getElementById('appsScriptManifest')!,
-  appsScriptCode: document.getElementById('appsScriptCode')!
+  appsScriptCode: document.getElementById('appsScriptCode')!,
+  btnInstallApp: document.getElementById('btnInstallApp') as HTMLButtonElement,
+  pwaInstallSection: document.getElementById('pwaInstallSection') as HTMLElement,
+  pwaInstallPromptRow: document.getElementById('pwaInstallPromptRow') as HTMLElement,
+  btnModalInstallApp: document.getElementById('btnModalInstallApp') as HTMLButtonElement,
+  pwaIosGuide: document.getElementById('pwaIosGuide') as HTMLElement
 };
 
 el.appsScriptManifest.textContent = GOOGLE_APPS_SCRIPT_MANIFEST;
@@ -1924,6 +1946,29 @@ btnCopyScript.addEventListener('click', async () => {
     }, 3000);
   }
 });
+
+function renderPwaInstallUI(mode: InstallMode): void {
+  el.btnInstallApp.hidden = mode !== 'prompt';
+  el.pwaInstallSection.hidden = mode === 'installed' || mode === 'unsupported';
+  el.pwaInstallPromptRow.hidden = mode !== 'prompt';
+  el.pwaIosGuide.hidden = mode !== 'ios-manual';
+}
+
+const pwaController = createPwaController(renderPwaInstallUI);
+renderPwaInstallUI(pwaController.getMode());
+
+async function triggerPwaInstall(): Promise<void> {
+  const outcome = await pwaController.promptInstall();
+  if (outcome === 'accepted') {
+    if (el.driveModal.open) {
+      el.driveModal.close();
+    }
+    showToast('Đã cài Âm Lịch Hôm Nay lên thiết bị');
+  }
+}
+
+el.btnInstallApp.addEventListener('click', () => void triggerPwaInstall());
+el.btnModalInstallApp.addEventListener('click', () => void triggerPwaInstall());
 
 // Populate calendar month/year quick jump selects
 for (let m = 1; m <= 12; m++) {
